@@ -1,0 +1,330 @@
+export const portfolioContent = {
+  identity: {
+    name: "Naveen U",
+    tagline:
+      "building useful things for the web, one thoughtful detail at a time.",
+    techStack: ["MongoDB", "Express", "React", "Node.js", "TypeScript"],
+    floatingTechStack: [
+      "MongoDB",
+      "Express",
+      "React",
+      "Node.js",
+      "TypeScript",
+      "Angular",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "SQL",
+    ],
+    city: "Kochi",
+    utcOffset: "UTC +5:30",
+    email: "naveenu4321@gmail.com",
+    socials: [
+      { label: "github", href: "https://github.com/NAVEENU90" },
+      { label: "linkedin", href: "https://www.linkedin.com/in/er-naveen-u" },
+    ],
+  },
+  ui: {
+    loadingLabel: "loading portfolio",
+    loadingEyebrow: "portfolio / developer",
+    loadingMessage: "preparing the experience",
+    skipToContent: "skip to content",
+    logoLabel: "Naveen U home",
+    navigationLabel: "main navigation",
+    mobileMenuLabel: "toggle navigation menu",
+    themeToggleLabel: "toggle color theme",
+    documentTitle: "Naveen U / developer portfolio",
+    orderOffer: "order a website",
+    discount: "20% off",
+    heroGreeting: "hey, i am Naveen",
+    headlineSets: [
+      ["MERN", "Developer"],
+      ["MEAN", "Developer"],
+    ],
+    techStackLabel: "core stack",
+    introductionLabel: "introduction / developer",
+    selectedProject: "selected project / 01",
+    openSource: "open source",
+    viewProject: "view project",
+    projectPreview: "project preview",
+    available: "available for freelance",
+    statusSeparator: "|",
+    scrollCue: "scroll to explore",
+    windowLabel: "project preview window",
+    projectMeta: "role / stack / status",
+    projectYear: "2026",
+    projectCategory: "web development",
+    basedIn: "based in",
+    socialLinksLabel: "social links",
+    projectsLabel: "projects / selected work",
+    projectsHeading: "selected projects / 05",
+    liveLink: "live link",
+    github: "github",
+    aboutLabel: "about / developer",
+    aboutHeading: "about",
+    servicesLabel: "services / what i do",
+    servicesHeading: "services",
+    processLabel: "process / how we work",
+    processHeading: "how we work",
+    pricingLabel: "pricing / starting points",
+    pricingHeading: "starting points",
+    contactLabel: "contact / inquiries",
+    contactHeading: "have a project in mind?",
+    letsTalk: "let's talk",
+    from: "from",
+    backToTop: "back to top",
+    copyright: "©",
+    contactDialogLabel: "start a project",
+    contactDialogDescription:
+      "Tell me what you're building and I'll get back to you.",
+    contactNameLabel: "your name",
+    contactEmailLabel: "email",
+    contactTypeLabel: "project type",
+    contactMessageLabel: "message",
+    contactNamePlaceholder: "Your name",
+    contactEmailPlaceholder: "you@example.com",
+    contactMessagePlaceholder: "A short project description...",
+    contactSubmit: "send request",
+    contactSending: "sending...",
+    contactCancel: "cancel",
+    contactClose: "close contact form",
+    contactSuccessTitle: "message sent",
+    contactSuccessMessage:
+      "Thanks for reaching out. I'll get back to you soon.",
+    contactSuccessClose: "close success message",
+    contactErrorMessage:
+      "Your message could not be sent. Please try again or email me directly.",
+    contactSetupMessage:
+      "Email delivery isn't configured here yet. Send your request from your email app:",
+    contactDraftMessage:
+      "Your email app should open with this request ready to send. Complete sending it there.",
+    contactCooldownMessage:
+      "A request was already sent. Please wait before sending another.",
+    contactCooldownLabel: "you can send another request in",
+    contactAvailable: "available for freelance",
+    contactReplyTime: "Usually replies within 24 hours",
+    contactProjectOptions: [
+      "Landing page",
+      "Business website",
+      "Online store",
+      "Web app / MVP",
+      "Other",
+    ],
+  },
+  navigation: [
+    { label: "projects", href: "#projects" },
+    { label: "about", href: "#about" },
+    { label: "services", href: "#services" },
+    { label: "pricing", href: "#pricing" },
+    { label: "contact", href: "#contact" },
+  ],
+  projects: [
+    {
+      id: "project-01",
+      title: "Employee Management System",
+      description:
+        "A centralized employee management platform for managing employee records, attendance, leave requests, and administrative operations.",
+      image: "/images/project-01.webp",
+      role: "design & development",
+      stack: [
+        "React",
+        "JavaScript",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+      ],
+      status: "live",
+      href: "https://ems-xwa1.vercel.app/login",
+      githubHref: "https://github.com/NAVEENU90/EMS",
+      openSource: false,
+    },
+    {
+      id: "project-02",
+      title: "Promptify",
+      description:
+        "An AI-powered prompt generation platform that helps users create, optimize, and manage prompts through an intuitive interface.",
+      image: "/images/project-02.webp",
+      role: "design & development",
+      stack: [
+        "React",
+        "JavaScript",
+        "Vite",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "JWT",
+        "Razorpay",
+      ],
+      status: "live",
+      href: "https://promptify-gipn.vercel.app/",
+      githubHref: "https://github.com/NAVEENU90/promptify",
+      openSource: false,
+    },
+    {
+      id: "project-03",
+      title: "BeachBeats",
+      description:
+        "A modern beach-themed web experience built with an interactive interface and responsive design, delivering a visually engaging user experience.",
+      image: "/images/project-03.webp",
+      role: "design & development",
+      stack: ["React", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui"],
+      status: "live",
+      href: "https://beachbeats.netlify.app/",
+      githubHref: "https://github.com/NAVEENU90/BeachBeats",
+      openSource: false,
+    },
+    {
+      id: "project-04",
+      title: "Taskpad",
+      description:
+        "A clean and intuitive task management application that helps users organize, track, and manage their daily tasks efficiently.",
+      image: "/images/project-04.webp",
+      role: "design & development",
+      stack: ["React", "JavaScript", "Vite", "Tailwind CSS"],
+      status: "live",
+      href: "https://taskpad-eight.vercel.app/",
+      githubHref: "https://github.com/NAVEENU90/Taskpad",
+      openSource: true,
+    },
+    {
+      id: "project-05",
+      title: "Pair Master",
+      description:
+        "An interactive memory card matching game that challenges players to find matching pairs while tracking moves and completion time, featuring smooth animations and responsive design.",
+      image: "/images/project-05.webp",
+      role: "design & development",
+      stack: ["HTML5", "CSS3", "JavaScript"],
+      status: "live",
+      href: "https://naveenu90.github.io/PAIR-MASTER/",
+      githubHref: "https://github.com/NAVEENU90/PAIR-MASTER",
+      openSource: false,
+    },
+  ],
+  about: {
+    statement: "i turn clear ideas into fast, thoughtful web experiences.",
+    paragraph:
+      "I'm Naveen, a full-stack developer who enjoys shaping useful ideas into responsive, reliable products. I care about clear interfaces, thoughtful details, and code that is easy to build on.",
+    stats: [
+      { value: "15+", label: "projects" },
+      { value: "India", label: "location" },
+      { value: "100%", label: "attention" },
+    ],
+    logoLabel: "N U geometric logo mark",
+  },
+  services: [
+    {
+      title: "web development",
+      description:
+        "Building fast, responsive web products with maintainable full-stack foundations.",
+      items: [
+        "custom web applications",
+        "responsive layouts",
+        "api integration",
+        "deployment",
+      ],
+    },
+    {
+      title: "ui implementation",
+      description:
+        "Turning design files into precise, accessible interfaces for every screen.",
+      items: [
+        "design to code",
+        "reusable components",
+        "interaction states",
+        "cross-browser support",
+      ],
+    },
+    {
+      title: "performance & accessibility",
+      description:
+        "Making digital experiences faster, easier to use, and more inclusive.",
+      items: [
+        "core web vitals",
+        "accessible semantics",
+        "seo foundations",
+        "code splitting",
+      ],
+    },
+  ],
+  process: [
+    {
+      title: "discovery",
+      description:
+        "Align on your goals, audience, requirements, and measures of success.",
+    },
+    {
+      title: "direction",
+      description:
+        "Shape the content, structure, and visual direction before building.",
+    },
+    {
+      title: "development",
+      description:
+        "Build the experience in focused iterations and test along the way.",
+    },
+    {
+      title: "launch",
+      description:
+        "Polish the details, prepare deployment, and support the release.",
+    },
+  ],
+  pricing: [
+    {
+      title: "landing page",
+      description: "A focused page for a product, service, launch, or event.",
+      timeline: "from 7 days",
+      price: "₹15,000",
+      features: [
+        "responsive design",
+        "contact form",
+        "seo basics",
+        "analytics setup",
+      ],
+    },
+    {
+      title: "business website",
+      description:
+        "A clear, flexible site for a growing business or personal brand.",
+      timeline: "from 12 days",
+      price: "₹35,000",
+      features: [
+        "up to 5 pages",
+        "cms-ready structure",
+        "performance tuning",
+        "deployment",
+      ],
+    },
+    {
+      title: "online store",
+      description:
+        "A product-led storefront with a straightforward purchase flow.",
+      timeline: "from 30 days",
+      price: "₹1,00,000",
+      features: [
+        "product catalog",
+        "cart and checkout",
+        "payment integration",
+        "admin workflow",
+      ],
+    },
+    {
+      title: "web app / mvp",
+      description:
+        "A tailored application that turns a product idea into a working release.",
+      timeline: "from 45 days",
+      price: "₹2,50,000",
+      features: [
+        "user accounts",
+        "database architecture",
+        "api integration",
+        "launch support",
+      ],
+    },
+  ],
+  contact: {
+    description:
+      "Tell me what you're building and where you'd like to take it. Share a few details and I'll be in touch.",
+  },
+} as const;
