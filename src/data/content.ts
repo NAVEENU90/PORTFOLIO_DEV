@@ -57,7 +57,7 @@ export const portfolioContent = {
     basedIn: "based in",
     socialLinksLabel: "social links",
     projectsLabel: "projects / selected work",
-    projectsHeading: "selected projects / 05",
+    projectsHeading: "selected projects / 06",
     liveLink: "live link",
     github: "github",
     aboutLabel: "about / developer",
@@ -95,9 +95,9 @@ export const portfolioContent = {
     contactErrorMessage:
       "Your message could not be sent. Please try again or email me directly.",
     contactSetupMessage:
-      "Email delivery isn't configured here yet. Send your request from your email app:",
+      "EmailJS isn't configured for this site. You can contact me at:",
     contactDraftMessage:
-      "Your email app should open with this request ready to send. Complete sending it there.",
+      "EmailJS is unavailable, so your message wasn't sent. Use the email link above instead.",
     contactCooldownMessage:
       "A request was already sent. Please wait before sending another.",
     contactCooldownLabel: "you can send another request in",
@@ -121,10 +121,34 @@ export const portfolioContent = {
   projects: [
     {
       id: "project-01",
+      title: "CampusBuzz",
+      description:
+        "A full-stack student community platform featuring discussions, voting, community membership, search, and an administrative dashboard with content moderation and interactive analytics.",
+      image: "/images/project-01.webp",
+      role: "design & development",
+      stack: [
+        "React",
+        "JavaScript",
+        "Vite",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "JWT",
+        "Axios",
+        "Recharts",
+      ],
+      status: "live",
+      href: "https://campus-buzz-ruby.vercel.app/",
+      githubHref: "https://github.com/NAVEENU90/CampusBuzz",
+      openSource: false,
+    },
+    {
+      id: "project-02",
       title: "Employee Management System",
       description:
         "A centralized employee management platform for managing employee records, attendance, leave requests, and administrative operations.",
-      image: "/images/project-01.webp",
+      image: "/images/project-02.webp",
       role: "design & development",
       stack: [
         "React",
@@ -140,11 +164,11 @@ export const portfolioContent = {
       openSource: false,
     },
     {
-      id: "project-02",
+      id: "project-03",
       title: "Promptify",
       description:
-        "An AI-powered prompt generation platform that helps users create, optimize, and manage prompts through an intuitive interface.",
-      image: "/images/project-02.webp",
+        "An AI-powered text-to-image generation platform with a credit-based usage system and integrated payment functionality.",
+      image: "/images/project-03.webp",
       role: "design & development",
       stack: [
         "React",
@@ -163,11 +187,11 @@ export const portfolioContent = {
       openSource: false,
     },
     {
-      id: "project-03",
+      id: "project-04",
       title: "BeachBeats",
       description:
         "A modern beach-themed web experience built with an interactive interface and responsive design, delivering a visually engaging user experience.",
-      image: "/images/project-03.webp",
+      image: "/images/project-04.webp",
       role: "design & development",
       stack: ["React", "TypeScript", "Vite", "Tailwind CSS", "shadcn/ui"],
       status: "live",
@@ -176,11 +200,11 @@ export const portfolioContent = {
       openSource: false,
     },
     {
-      id: "project-04",
+      id: "project-05",
       title: "Taskpad",
       description:
         "A clean and intuitive task management application that helps users organize, track, and manage their daily tasks efficiently.",
-      image: "/images/project-04.webp",
+      image: "/images/project-05.webp",
       role: "design & development",
       stack: ["React", "JavaScript", "Vite", "Tailwind CSS"],
       status: "live",
@@ -189,11 +213,11 @@ export const portfolioContent = {
       openSource: true,
     },
     {
-      id: "project-05",
+      id: "project-06",
       title: "Pair Master",
       description:
         "An interactive memory card matching game that challenges players to find matching pairs while tracking moves and completion time, featuring smooth animations and responsive design.",
-      image: "/images/project-05.webp",
+      image: "/images/project-06.webp",
       role: "design & development",
       stack: ["HTML5", "CSS3", "JavaScript"],
       status: "live",

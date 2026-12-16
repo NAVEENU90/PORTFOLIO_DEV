@@ -101,21 +101,8 @@ export function ContactModal({ open, onClose }: ContactModalProps) {
     if (!form) return;
 
     if (!emailJsConfigured) {
-      const values = new FormData(form);
-      const subject = `Portfolio inquiry: ${String(values.get("project_type"))}`;
-      const body = [
-        `Name: ${String(values.get("from_name"))}`,
-        `Email: ${String(values.get("from_email"))}`,
-        `Project type: ${String(values.get("project_type"))}`,
-        "",
-        String(values.get("message")),
-      ].join("\n");
-      const mailto = new URL(`mailto:${identity.email}`);
-      mailto.searchParams.set("subject", subject);
-      mailto.searchParams.set("body", body);
       setErrorMessage(ui.contactDraftMessage);
       setStatus("draft");
-      window.location.href = mailto.toString();
       return;
     }
 
